@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informativa sulla Privacy - DomusConti</title>
+  <style>
+    :root {
+      --primary: #0f766e;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px 36px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    .back-link {
+      display: inline-block;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+    .back-link:hover { text-decoration: underline; }
+    h1 {
+      font-size: 1.9rem;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.2rem;
+      color: #0f172a;
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    p, ul {
+      margin-bottom: 14px;
+      color: #334155;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--primary);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">&larr; Torna alla pagina principale</a>
+    <h1>Informativa sulla Privacy</h1>
+    <p class="updated">Ultimo aggiornamento: 12 dicembre 2026 &middot; Applicazione: <strong>DomusConti</strong></p>
+
+    <p>
+      La presente Informativa sulla Privacy descrive come <strong>DomusConti</strong> (gestita da <strong>HexaByte</strong> e accessibile all'indirizzo <a href="https://domusconti.ai.studio">https://domusconti.ai.studio</a>) raccoglie, utilizza e protegge le informazioni degli utenti ai sensi del Regolamento (UE) 2016/679 (GDPR).
+    </p>
+
+    <h2>1. Titolare del trattamento e contatti</h2>
+    <p>
+      L'applicazione è sviluppata e gestita da <strong>HexaByte</strong>. Per qualsiasi richiesta relativa alla privacy o alla gestione dei dati è possibile scrivere a: <a href="mailto:domusconti-support@googlegroups.com">domusconti-support@googlegroups.com</a>.
+    </p>
+
+    <h2>2. Dati raccolti e modalità di archiviazione</h2>
+    <p>DomusConti è progettata secondo il principio di minimizzazione dei dati:</p>
+    <ul>
+      <li><strong>Dati di autenticazione:</strong> L'accesso avviene tramite Google Sign-In / Firebase Authentication. Vengono elaborati esclusivamente l'identificativo univoco dell'account (UID), l'indirizzo email e il nome associato al profilo Google per consentire l'autenticazione sicura.</li>
+      <li><strong>Dati delle utenze e spese domestiche:</strong> Le informazioni inserite dall'utente o estratte dalle bollette (importi, scadenze, consumi di energia elettrica, gas, acqua e altre spese domestiche) sono salvate esclusivamente nello spazio personale dell'utente su Cloud Firestore e/o sul suo spazio Google Drive personale (tramite permessi limitati ai file creati dall'app).</li>
+      <li><strong>Elaborazione documenti PDF tramite AI:</strong> Quando l'utente carica una bolletta in formato PDF per l'estrazione automatica dei dati, i contenuti testuali strettamente necessari all'individuazione di importi e consumi vengono elaborati tramite le API di Google Gemini senza essere utilizzati per l'addestramento pubblico dei modelli.</li>
+    </ul>
+
+    <h2>3. Finalità del trattamento</h2>
+    <p>I dati vengono trattati esclusivamente per:</p>
+    <ul>
+      <li>Consentire l'accesso autenticato all'applicazione e la sincronizzazione dei dati dell'utente;</li>
+      <li>Estrarre, organizzare e archiviare i dati di consumo e spesa delle utenze domestiche;</li>
+      <li>Generare grafici comparativi mensili e annuali dei costi e dei consumi familiari.</li>
+    </ul>
+
+    <h2>4. Condivisione e cessione a terzi</h2>
+    <p>
+      <strong>HexaByte non vende, non affitta e non cede a terzi i dati personali, domestici o contabili degli utenti.</strong> I dati non vengono utilizzati per profilazione pubblicitaria né comunicati a soggetti esterni, fatto salvo l'impiego dell'infrastruttura tecnica di Google Cloud / Firebase necessaria al funzionamento del servizio.
+    </p>
+
+    <h2>5. Uso delle API di Google (Limited Use Disclosure)</h2>
+    <p>
+      L'utilizzo e il trasferimento ad altre app delle informazioni ricevute dalle API di Google da parte di DomusConti rispettano pienamente i <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Termini relativi ai dati utente dei servizi API di Google</a>, inclusi i requisiti di utilizzo limitato (<em>Limited Use</em>).
+    </p>
+
+    <h2>6. Sicurezza e diritti dell'utente</h2>
+    <p>
+      Tutte le comunicazioni avvengono tramite protocollo cifrato HTTPS. L'utente mantiene in ogni momento il pieno controllo sui propri dati e può modificarli, esportarli o eliminarli direttamente dall'interfaccia dell'applicazione, nonché revocare l'accesso all'app dalle impostazioni del proprio Account Google.
+    </p>
+
+    <footer>
+      &copy; 2026 HexaByte &middot; <a href="index.html">Home</a> &middot; <a href="terms.html">Termini di Servizio</a>
+    </footer>
+  </div>
+</body>
+</html>
